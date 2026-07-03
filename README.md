@@ -5,7 +5,7 @@ prediction in naturalistic face-to-face dyadic conversation, or is audio enough?
 Graduate research project for **CSCI 535 (Multimodal Probabilistic Learning) at
 USC**, using Meta's **Seamless Interaction** corpus.
 
-**Authors:** Gerardo Huerta, Rasika Ramanan, Arianna Yuan, Kaitlin Zareno.
+**Authors:** Rasika Ramanan, Arianna Yuan, Kaitlin Zareno, Gerardo Huerta.
 
 ## Task
 
@@ -110,8 +110,8 @@ scripts/     data download, feature extraction, fusion models, training, figures
   join coordination features against per-horizon labels and emit labeled rows
   plus per-class summary statistics
 
-> Note: the coordination scripts originally hard-coded a local absolute path;
-> they now use a relative `BASE_DIR = "data"` that you can point at your own data
+> Note: the coordination scripts originally hard-coded a local absolute path.
+> They now use a relative `BASE_DIR = "data"` that you can point at your own data
 > root.
 
 ## Data
